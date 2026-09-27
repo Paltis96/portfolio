@@ -66,5 +66,5 @@
 </template>
 
 <script setup>
-const cv = '/files/D_Kovshun_CV.pdf';
+const cv = '/files/D_Kovshun_CV_2026.pdf';
 </script>

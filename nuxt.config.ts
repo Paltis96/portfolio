@@ -17,13 +17,15 @@ export default defineNuxtConfig({
     '@nuxt/ui',
     '@nuxt/image',
     '@nuxt/eslint',
-    'nuxt-aos',
     '@nuxtjs/i18n',
     '@nuxt/content',
     "@nuxtjs/robots",
     "@nuxtjs/sitemap"
   ],
   css: ['~/assets/css/main.css'],
+  image: {
+    provider: 'ipx',
+  },
   i18n: {
     locales: [
       { code: 'en', name: 'English', language: 'en', file: 'en.json' },
@@ -35,7 +37,7 @@ export default defineNuxtConfig({
     baseUrl: 'https://dkov.xyz',
   }, icon: {
     serverBundle: {
-      collections: ['lucide', 'ri', 'simple-icons', 'circle-flags', 'simple-line-icons']
+      collections: ['lucide', 'ri', 'simple-icons', 'circle-flags', 'simple-line-icons', 'gis']
     },
     clientBundle: {
       icons: [

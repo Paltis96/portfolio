@@ -21,13 +21,13 @@
     "better-sqlite3": "^12.2.0",
     "eslint": "^9.29.0",
     "nuxt": "^3.17.5",
-    "nuxt-aos": "^1.2.6",
     "typescript": "^5.8.3",
     "vue": "^3.5.16",
     "vue-router": "^4.5.1"
   },
   "devDependencies": {
     "@iconify-json/circle-flags": "^1.2.6",
+    "@iconify-json/gis": "^1.2.6",
     "@iconify-json/lucide": "^1.2.56",
     "@iconify-json/ri": "^1.2.5",
     "@iconify-json/simple-icons": "^1.2.42",

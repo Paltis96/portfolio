@@ -23,9 +23,6 @@ export default defineNuxtConfig({
     "@nuxtjs/sitemap"
   ],
   css: ['~/assets/css/main.css'],
-  image: {
-    provider: 'ipx',
-  },
   i18n: {
     locales: [
       { code: 'en', name: 'English', language: 'en', file: 'en.json' },

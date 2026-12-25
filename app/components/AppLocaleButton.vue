@@ -9,7 +9,7 @@
       class="rounded-full px-4 hover:bg-accented"
     />
     <template #content>
-      <UButtonGroup orientation="vertical">
+      <UFieldGroup orientation="vertical">
         <UButton
           v-for="(locale, idx) in locales"
           :key="idx"
@@ -19,7 +19,7 @@
           :variant="locale.code == curLocale ? 'soft' : 'ghost'"
           @click="switchLocale(locale.code)"
         />
-      </UButtonGroup>
+      </UFieldGroup>
     </template>
   </UPopover>
 </template>

@@ -32,7 +32,7 @@
           {{ data.title }}
         </h2>
 
-        <UButtonGroup
+        <UFieldGroup
           size="lg"
           class="relative inline-flex -space-x-px w-full mt-auto"
         >
@@ -55,7 +55,7 @@
             variant="subtle"
             label="Source"
           />
-        </UButtonGroup>
+        </UFieldGroup>
       </div>
     </div>
   </div>

@@ -19,6 +19,8 @@ export default defineNuxtConfig({
     },
   },
   sitemap: { discoverImages: false },
+  // keep the CSS inside the page, so nothing has to load before the first paint
+  features: { inlineStyles: true },
   devtools: { enabled: true },
   modules: [
     '@nuxt/icon',
@@ -42,6 +44,8 @@ export default defineNuxtConfig({
     detectBrowserLanguage: false,
     baseUrl: 'https://dkov.xyz',
   }, icon: {
+    // keep icons at text size, not Nuxt UI's larger button icons
+    cssLayer: '',
     serverBundle: {
       collections: ['lucide', 'ri', 'simple-icons', 'circle-flags', 'simple-line-icons', 'gis']
     },

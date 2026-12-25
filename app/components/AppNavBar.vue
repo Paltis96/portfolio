@@ -4,7 +4,7 @@
       <div
         class="flex bg-muted/80 backdrop-blur-sm rounded-full border border-muted/50 shadow-lg shadow-neutral-950/5"
       >
-        <UButtonGroup>
+        <UFieldGroup>
           <UButton
             v-for="item in navigation"
             :key="item.name"
@@ -27,7 +27,7 @@
           />
           <AppLocaleButton />
           <AppColorModeButton />
-        </UButtonGroup>
+        </UFieldGroup>
       </div>
     </nav>
   </header>

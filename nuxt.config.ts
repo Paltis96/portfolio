@@ -39,6 +39,7 @@ export default defineNuxtConfig({
       optimizeTranslationDirective: false,
     },
     defaultLocale: 'en',
+    detectBrowserLanguage: false,
     baseUrl: 'https://dkov.xyz',
   }, icon: {
     serverBundle: {

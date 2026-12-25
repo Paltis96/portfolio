@@ -1,67 +1,50 @@
 <template>
-  <div
-    class="min-h-[calc(100%-58px)] md:min-h-[calc(100%-92px)] lg:min-h-[calc(100%-142px)] lg:pt-15.5"
+  <main
+    class="min-h-[calc(100%-58px)] md:min-h-[calc(100%-92px)] lg:min-h-[calc(100%-142px)]"
   >
     <div
-      class="w-full container flex flex-col justify-center mx-auto px-4 sm:px-6 lg:px-8 lg:grid gap-8 sm:gap-y-12 py-10 sm:py-20 lg:py-20"
+      class="container mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-28 lg:pt-36 pb-12 lg:pb-24"
     >
-      <div class="text-center">
-        <h1
-          class="text-5xl text-pretty tracking-tight font-bold text-highlighted sm:text-5xl"
-        >
+      <div class="flex flex-col items-center text-center mb-10 lg:mb-12">
+        <h1 class="text-4xl sm:text-5xl tracking-tight font-bold text-highlighted">
           {{ $t("project.title") }}
         </h1>
-       <div class="text-lg sm:text-xl/8 text-muted text-balance mt-6">
-            {{ $t("project.subtitle") }}
-          </div>
-      </div>
-      <div class="flex md:max-w-l gap-4 justify-center">
-        <UButton
-          :color="!selectedTag ? 'primary' : 'neutral'"
-          variant="outline"
-          @click="cleanTag"
-        >
-          All</UButton
-        >
-        <div v-for="(item, index) in tags" :key="index">
+        <p class="text-lg text-muted text-balance mt-4">
+          {{ $t("project.subtitle") }}
+        </p>
+        <div class="flex gap-1 mt-8">
           <UButton
-            :color="selectedTag === item.name ? 'primary' : 'neutral'"
-            variant="outline"
-            @click="setTag(item.name)"
-          >
-            <UIcon
-              class="mr-2 flex align-middle justify-center"
-              :name="item.icon"
-            />
-            {{ item.name }}</UButton
-          >
+            v-for="item in tags"
+            :key="item.label"
+            :label="item.label"
+            :icon="item.icon"
+            :color="selectedTag === item.tag ? 'primary' : 'neutral'"
+            :variant="selectedTag === item.tag ? 'soft' : 'ghost'"
+            size="lg"
+            @click="selectedTag = item.tag"
+          />
         </div>
       </div>
+      <ProjectItemList :tag="selectedTag" />
     </div>
-    <SectionWrapper><ProjectItemList  :tag="selectedTag"/></SectionWrapper>
-  </div>
+  </main>
 </template>
 
 <script setup lang="ts">
 const { t } = useI18n();
-const selectedTag: Ref<string | undefined> = ref("GIS");
-const tags = ref([
-  { name: "GIS", icon: "simple-line-icons-map" },
-  { name: "Hobby", icon: "simple-line-icons-rocket" },
-]);
+const selectedTag = ref<string | undefined>("GIS");
+const tags = [
+  { label: "All", tag: undefined, icon: undefined },
+  { label: "GIS", tag: "GIS", icon: "simple-line-icons:map" },
+  { label: "Hobby", tag: "Hobby", icon: "simple-line-icons:rocket" },
+];
 
-const cleanTag = () => {
-  selectedTag.value = undefined;
-};
-const setTag = (tag: string) => {
-  selectedTag.value = tag;
-};
 useHead({
   title: t("project.title"),
 });
 useSeoMeta({
-  description: () => t("project.subtitle"),
+  description: () => t("seo.projects"),
   ogTitle: () => `${t("project.title")} | ${t("hero.name")}`,
-  ogDescription: () => t("project.subtitle"),
+  ogDescription: () => t("seo.projects"),
 });
 </script>

@@ -2,6 +2,7 @@
   <UPopover v-model:open="open">
     <UButton
       icon="lucide:languages"
+      :aria-label="$t('navigation.language')"
       color="neutral"
       variant="ghost"
       size="xl"

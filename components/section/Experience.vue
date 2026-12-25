@@ -43,7 +43,7 @@ const work = computed(() =>
     return {
       title: rt(x.title),
       date: rt(x.date),
-      avatar: { src: rt(x.avatar) },
+      avatar: { src: rt(x.avatar), alt: rt(x.title) },
       descriptions: x.descriptions.map((y) => rt(y)),
     };
   })
@@ -54,7 +54,7 @@ const education = computed(() =>
     return {
       title: rt(x.title),
       description: rt(x.description),
-      avatar: { src: rt(x.avatar) },
+      avatar: { src: rt(x.avatar), alt: rt(x.title) },
     };
   })
 );

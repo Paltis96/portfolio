@@ -2,6 +2,7 @@
   <ClientOnly v-if="!colorMode?.forced">
     <UButton
       :icon="isDark ? 'lucide:moon' : 'lucide:sun'"
+      :aria-label="$t('navigation.theme')"
       color="neutral"
       variant="ghost"
       size="xl"

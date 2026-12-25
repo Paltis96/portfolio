@@ -7,6 +7,7 @@
       color="neutral"
       variant="ghost"
       :href="v.href"
+      :aria-label="v.name"
       external
       target="_blank"
       
@@ -21,12 +22,12 @@
 <script setup lang="ts">
 const social = [
   {
-    name: "linkedin",
+    name: "LinkedIn",
     icon: "ri:linkedin-line",
     href: "https://www.linkedin.com/in/dkovshun/",
   },
   {
-    name: "github",
+    name: "GitHub",
     icon: "ri:github-line",
     href: "https://github.com/Paltis96",
   },

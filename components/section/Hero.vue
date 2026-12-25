@@ -20,9 +20,9 @@
             <div
               class="bg-(--ui-bg)/50 absolute top-0 left-0 w-full h-full z-0 blur-xl"
             />
-            <h3 class="text-highlighted relative font-bold text-xl mb-1">
+            <p class="text-highlighted relative font-bold text-xl mb-1">
               {{ $t("hero.name") }}
-            </h3>
+            </p>
             <UBadge
               icon="circle-flags:lang-uk"
               variant="solid"

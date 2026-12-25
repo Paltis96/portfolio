@@ -2,7 +2,9 @@
   "navigation": {
     "home": "Home",
     "projects": "Projects",
-    "resume": "CV"
+    "resume": "CV",
+    "language": "Language",
+    "theme": "Color theme"
   },
   "hero": {
     "name": "Denys Kovshun",
@@ -22,7 +24,7 @@
   },
   "project": {
     "title": "Projects",
-    "subtitle": "A collection of demos, hobby builds, and public projects."
+    "subtitle": "GIS and web mapping work, plus hobby builds."
   },
   "education": [
     {
@@ -109,6 +111,7 @@
     }
   ],
   "seo": {
-    "description": "GIS developer, six years across spatial data pipelines, web mapping and full-stack applications for real estate, EV charging, agriculture and energy."
+    "description": "GIS developer, six years across spatial data pipelines, web mapping and full-stack applications for real estate, EV charging, agriculture and energy.",
+    "projects": "GIS and web mapping projects: route planning, spatial analysis and in-browser map tools, plus hobby builds."
   }
 }

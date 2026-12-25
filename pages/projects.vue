@@ -44,7 +44,7 @@
 
 <script setup lang="ts">
 const { t } = useI18n();
-const selectedTag: Ref<string | undefined> = ref(undefined);
+const selectedTag: Ref<string | undefined> = ref("GIS");
 const tags = ref([
   { name: "GIS", icon: "simple-line-icons-map" },
   { name: "Hobby", icon: "simple-line-icons-rocket" },

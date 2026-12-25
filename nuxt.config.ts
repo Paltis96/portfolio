@@ -11,6 +11,14 @@ export default defineNuxtConfig({
     url: 'https://dkov.xyz',
     name: 'Denys Kovshun — Fullstack GIS developer',
   },
+  // build the pages ahead of time so Netlify serves them as files, without a function start
+  nitro: {
+    prerender: {
+      autoSubfolderIndex: false,
+      routes: ['/', '/projects', '/uk', '/uk/projects', '/sitemap.xml'],
+    },
+  },
+  sitemap: { discoverImages: false },
   devtools: { enabled: true },
   modules: [
     '@nuxt/icon',

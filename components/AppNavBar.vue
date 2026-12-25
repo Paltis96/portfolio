@@ -1,5 +1,5 @@
 <template>
-  <header class="fixed inset-x-0 max-sm:bottom-5 lg:top-5 z-50">
+  <header class="fixed inset-x-0 max-sm:bottom-5 sm:top-5 z-50">
     <nav class="flex items-center justify-center">
       <div
         class="flex bg-muted/80 backdrop-blur-sm rounded-full border border-muted/50 shadow-lg shadow-neutral-950/5"
